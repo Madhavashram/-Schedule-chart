@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Audio files
+uploads/
+outputs/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Model cache
+.cache/
+models/
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
